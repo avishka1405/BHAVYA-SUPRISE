@@ -1,0 +1,103 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: #fff7f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Poppins", Arial, sans-serif;
+}
+
+.container {
+    text-align: center;
+}
+
+.bow {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+.question-box {
+    background: white;
+    padding: 30px 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.question-box h2 {
+    margin: 0;
+    color: #333;
+    font-weight: 500;
+}
+.buttons {
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.buttons button {
+    border: none;
+    padding: 10px 22px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buttons button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.yes {
+   display: inline-block;      /* IMPORTANT */
+    border: none;
+    text-decoration: none;
+    background: #ffb6c1;
+    color: white;
+    padding: 10px 22px;
+    font-size: 16px;
+    border-radius: 20px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+.yes:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+.no {
+    background: #ddd;
+    color: #555;
+}
+.css-heart {
+    width: 30px;
+    height: 30px;
+    background: #ff6b81;
+    position: relative;
+    transform: rotate(-45deg);
+    margin: 0 auto 15px;
+    animation: pulse 1.5s infinite;
+}
+
+.css-heart::before,
+.css-heart::after {
+    content: "";
+    width: 30px;
+    height: 30px;
+    background: #ff6b81;
+    border-radius: 50%;
+    position: absolute;
+}
+
+.css-heart::before {
+    top: -15px;
+    left: 0;
+}
+
+.css-heart::after {
+    left: 15px;
+    top: 0;
+}
+
